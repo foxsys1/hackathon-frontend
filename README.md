@@ -1,3 +1,5 @@
+# hackathon-frontend
+
 <div align="center">
   <img src="assets/icons/koscheck_logo.svg" height="80" alt="KosCheck Logo" />
   <h1>KosCheck</h1>
@@ -124,3 +126,8 @@ Ready to run KosCheck locally? Follow these steps:
 
 ---
 *Made with ❤️ by yazid*
+
+
+## Overview
+
+Clean, structured implementation and documentation.
